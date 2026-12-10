@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "1.3",
   "apkUrl": "https://wendpangadigital.github.io/SmartClass_Apk/",
-  "changelog": "- Nouvelle version de SmartClass disponible\n- Correction de note maximale en problème au CM1. Appuyez sur télécharger. quand le téléchargement est terminé, appuyez sur le fichier obtenu pour mettre à jour",
+  "changelog": "- Nouvelle version de SmartClass disponible\n- Correction des bugs de transmission de la meilleure moyenne.Appuyez sur Télécharger. Quand le téléchargement est terminé, appuyez sur le fichier obtenu pour mettre à jour",
   "minVersionCode": 1
 }
